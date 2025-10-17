@@ -24,7 +24,7 @@ A/B Тестирование: Встроенный механизм для ср�
 
 Клонируйте репозиторий:
 
-git clone [https://github.com/ВАШ_НИКНЕЙМ/realtime-recommendation-system.git](https://github.com/ВАШ_НИКНЕЙМ/realtime-recommendation-system.git)
+git clone https://github.com/DarkKing5/lab_7_8.git
 cd realtime-recommendation-system
 
 
